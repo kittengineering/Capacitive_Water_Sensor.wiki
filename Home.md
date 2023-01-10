@@ -162,10 +162,8 @@ style="width:2.35in;height:5.0902in" />
 
 |            |                                                                  |
 |------------|------------------------------------------------------------------|
-| 0cm depth  | <img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Audio%20spectrum_0cm_H2O.png" 
-              style="width:3.3098in;height:3.8264in" />                         |
-| 41cm depth | <img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Audio%20spectrum_41cm_H2O.png" 
-              style="width:3.3098in;height:3.8299in" />                         |
+| 0cm depth  | <img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Audio%20spectrum_0cm_H2O.png" style="width:3.3098in;height:3.8264in" /> |
+| 41cm depth | <img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Audio%20spectrum_41cm_H2O.png" style="width:3.3098in;height:3.8299in" /> |
 
 # <span id="anchor-11"></span>Extra information
 
