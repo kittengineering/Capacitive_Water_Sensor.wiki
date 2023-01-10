@@ -126,7 +126,9 @@ style="width:2.35in;height:3.0701in" /></td>
 
 # 
 
-# <span id="anchor-6"></span><span id="anchor-7"></span>Calibrating<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Screenshot_Calibration.png"
+# <span id="anchor-6"></span><span id="anchor-7"></span>Calibrating
+
+<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Screenshot_Calibration.png"
 style="width:2.35in;height:2.9598in" />
 
 To get correct measurements from the device it needs to be calibrated.
