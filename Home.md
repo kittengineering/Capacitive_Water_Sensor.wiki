@@ -126,7 +126,7 @@ style="width:2.35in;height:3.0701in" /></td>
 
 # 
 
-# <span id="anchor-6"></span><span id="anchor-7"></span>Calibrating<img src="Pictures/10000001000002D900000398085331E97EDDDADE.png"
+# <span id="anchor-6"></span><span id="anchor-7"></span>Calibrating<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Screenshot_Calibration.png"
 style="width:2.35in;height:2.9598in" />
 
 To get correct measurements from the device it needs to be calibrated.
@@ -134,8 +134,8 @@ To get correct measurements from the device it needs to be calibrated.
 To do this connect the device to a multimeter and take measurements for
 different depths.
 
-<img src="Pictures/1000000000000900000006C0FF156131086798C5.jpg"
-style="width:2.2256in;height:1.6693in" /><img src="Pictures/1000000000000900000006C056142F487F5D8817.jpg"
+<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Ca_0cm.jpg"
+style="width:2.2256in;height:1.6693in" /><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Ca_41cm.jpg"
 style="width:2.2126in;height:1.6571in" />
 
 ## 
@@ -152,17 +152,17 @@ style="width:4.8839in;height:3.0075in" />
 
 ## <span id="anchor-9"></span>Depending on the depth different frequencies will be generated
 
-<img src="Pictures/100000000000043800000924771F16E87D7685C9.png"
-style="width:2.35in;height:5.0902in" /><img src="Pictures/1000000000000438000009243856D4FD9D9ED798.png"
+<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Audio%20spectrum%202020-05-31%2016-53-47.png"
+style="width:2.35in;height:5.0902in" /><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Audio%20spectrum%202020-05-31%2016-54-56.png"
 style="width:2.35in;height:5.0902in" />
 
 ### <span id="anchor-10"></span>Example results
 
 |            |                                                                  |
 |------------|------------------------------------------------------------------|
-| 0cm depth  | <img src="Pictures/100000000000042D000004D40A6895F8D37191A9.png" 
+| 0cm depth  | <img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Audio%20spectrum_0cm_H2O.png" 
               style="width:3.3098in;height:3.8264in" />                         |
-| 41cm depth | <img src="Pictures/1000000000000433000004DCBF072CB6A5BF5EA0.png" 
+| 41cm depth | <img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Audio%20spectrum_41cm_H2O.png" 
               style="width:3.3098in;height:3.8299in" />                         |
 
 # <span id="anchor-11"></span>Extra information
@@ -274,6 +274,3 @@ microphone impedance value.
 The example above assumes a 5 kohm microphone impedance (Rmic); to
 achieve an equivalent R4 impedance of 135 ohm (ReqD), the actual
 resistor value (R4) must be 139 ohms.
-
-<img src="Pictures/100000010000072100000A0D1C9184DC098525A8.png"
-style="width:8.3563in;height:11.7126in" />
