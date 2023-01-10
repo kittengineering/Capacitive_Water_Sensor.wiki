@@ -40,8 +40,7 @@ style="width:4.8811in;height:1.8898in" />
 
 # 
 
-# <span id="anchor-4"></span>Phone interface circuit<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Phone_Interface_Circuit.jpg"
-style="width:2.35in;height:3.1299in" />
+# <span id="anchor-4"></span>Phone interface circuit<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Phone_Interface_Circuit.jpg" style="width:2.35in;height:3.1299in" />
 
 Using an inverter combined with the correct resistors it is possible to
 generate a frequency depending on the electrical capacitance between the
