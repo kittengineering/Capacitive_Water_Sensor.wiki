@@ -10,7 +10,7 @@ easy to read on a smartphone.
 
 # <span id="anchor-2"></span><span id="anchor-3"></span>Bill of materials
 
-<img src="/../main/images/Two_tubes.jpg"
+<img src="/../images/Two_tubes.jpg"
 style="width:4.8811in;height:1.8898in" />
 
 - 19mm copper tape.
