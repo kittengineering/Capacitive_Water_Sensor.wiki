@@ -1,6 +1,3 @@
-<img src="Pictures/100000010000071B00000A0D4536ECBA20EF0711.png"
-style="width:8.2673in;height:11.802in" />
-
 # <span id="anchor"></span><span id="anchor-1"></span>Introduction
 
 During the Wetropolis project <https://www.wetropolis.nl/> there was
@@ -13,7 +10,7 @@ easy to read on a smartphone.
 
 # <span id="anchor-2"></span><span id="anchor-3"></span>Bill of materials
 
-<img src="Pictures/10000000000003AA00000172B5CF27CA9BFA3F23.jpg"
+<img src="/../main/images/Two_tubes.jpg"
 style="width:4.8811in;height:1.8898in" />
 
 - 19mm copper tape.
@@ -43,7 +40,7 @@ style="width:4.8811in;height:1.8898in" />
 
 # 
 
-# <span id="anchor-4"></span>Phone interface circuit<img src="Pictures/10000000000006C0000009001384C25165278EFA.jpg"
+# <span id="anchor-4"></span>Phone interface circuit<img src="/../main/images/Phone_Interface_Circuit.jpg"
 style="width:2.35in;height:3.1299in" />
 
 Using an inverter combined with the correct resistors it is possible to
