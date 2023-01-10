@@ -10,7 +10,7 @@ easy to read on a smartphone.
 
 # <span id="anchor-2"></span><span id="anchor-3"></span>Bill of materials
 
-<img src="/../images/Two_tubes.jpg"
+<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Two_tubes.jpg"
 style="width:4.8811in;height:1.8898in" />
 
 - 19mm copper tape.
@@ -40,7 +40,7 @@ style="width:4.8811in;height:1.8898in" />
 
 # 
 
-# <span id="anchor-4"></span>Phone interface circuit<img src="/../main/images/Phone_Interface_Circuit.jpg"
+# <span id="anchor-4"></span>Phone interface circuit<img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Phone_Interface_Circuit.jpg"
 style="width:2.35in;height:3.1299in" />
 
 Using an inverter combined with the correct resistors it is possible to
