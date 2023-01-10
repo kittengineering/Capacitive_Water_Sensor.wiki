@@ -65,7 +65,7 @@ style="width:8.2673in;height:5.8453in" />
 <td><p>Cut the PVC tubes to length:<br />
 550mm for the outer 3/4<sup>th</sup> PVC tube</p>
 <p>600mm for the inner 5/8<sup>th </sup>PVC Tube</p></td>
-<td><img src="Pictures/10000000000003AA00000172B5CF27CA9BFA3F23.jpg"
+<td><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Two_tubes.jpg"
 style="width:2.35in;height:0.9098in" /></td>
 </tr>
 <tr class="odd">
@@ -73,21 +73,21 @@ style="width:2.35in;height:0.9098in" /></td>
 <td><p>Cut 2 strips of copper tape of the same length, </p>
 <p>advised is 550mm and tape them on the inner PVC tube<br />
 (see 2a and 2b for placement)</p></td>
-<td><img src="Pictures/100000000000055C00000335425802F83D46CD88.jpg"
+<td><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Tape_electrodes_on_5-8_inch_PVC_tube.jpg"
 style="width:2.35in;height:1.3799in" /></td>
 </tr>
 <tr class="even">
 <td>2b</td>
 <td><p>fix the two strips on the inner PVC tube</p>
 <p>Leave a small 3 mm gap between the 2 strips as illustrated</p></td>
-<td><img src="Pictures/10000000000003200000025870FD12B148244A3F.jpg"
+<td><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/3mm_small_Gap.jpg"
 style="width:2.35in;height:1.7626in" /></td>
 </tr>
 <tr class="odd">
 <td>2c</td>
 <td>If fixed correctly there should be a large gap, approx. 9mm at the
 other side</td>
-<td><img src="Pictures/1000000000000320000002588194BD80BE695AF3.jpg"
+<td><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/9mm_Large_gap.jpg"
 style="width:2.35in;height:1.7098in" /></td>
 </tr>
 <tr class="even">
@@ -99,26 +99,26 @@ leave the upper part of the copper plate accessible</td>
 <tr class="odd">
 <td>4</td>
 <td>Solder the wire to the copper plates</td>
-<td><img src="Pictures/10000000000003F2000003A448BAD278FE0FB071.jpg"
+<td><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Solder_wires_to_electrodes.jpg"
 style="width:2.35in;height:2.1299in" /></td>
 </tr>
 <tr class="even">
 <td>5</td>
 <td>The smaller tube should extend out of the bigger tube at the bottom
 of the device:</td>
-<td><img src="Pictures/10000000000002D90000028423DC6903DC88531E.jpg"
+<td><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Smaller_tube_extents_at_bottom.jpg"
 style="width:2.35in;height:2.0402in" /></td>
 </tr>
 <tr class="odd">
 <td>6</td>
 <td>Seal top and bottom using epoxy</td>
-<td><img src="Pictures/100000000000043E0000046E425E3CED9840794D.jpg"
+<td><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Seal_Top_and_Bottom_with_5minutes_Expoxy_glue.jpg"
 style="width:2.35in;height:2.4098in" /></td>
 </tr>
 <tr class="even">
 <td>7</td>
 <td>Cover the electrodes with tape</td>
-<td><img src="Pictures/10000000000006C000000900A91C15A99A7F7E18.jpg"
+<td><img src="https://github.com/kittengineering/Capacitive_Water_Sensor/blob/main/images/Phone_Interface_Circuit.jpg"
 style="width:2.35in;height:3.0701in" /></td>
 </tr>
 </tbody>
